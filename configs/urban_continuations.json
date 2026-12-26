@@ -1,0 +1,48 @@
+{
+ "scenes_475": {
+  "start": "stage A",
+  "steps": 2500,
+  "steps_kept": [
+   2000,
+   2500
+  ],
+  "learning_rate": 0.00024,
+  "backbone_multiplier": 0.25,
+  "seeds": [
+   20261127,
+   20261128
+  ]
+ },
+ "scenes_660": {
+  "start": "stage C",
+  "start_evidence": "reconstructed from driver selection, checkpoint timing and stored detector settings; not recorded in a log",
+  "steps": 2500,
+  "steps_kept": [
+   2500,
+   2500,
+   2500
+  ],
+  "learning_rate": 0.0002,
+  "backbone_multiplier": 0.35,
+  "seeds": [
+   20261126,
+   20261127,
+   20261128
+  ]
+ },
+ "shared": {
+  "batch": 32,
+  "accumulation": 2,
+  "weight_decay": 0.03,
+  "averaging_factor": 0.995,
+  "flow_steps_train": 4,
+  "p_noise": 0.72,
+  "sig_max": 0.85,
+  "p_crop_hist": 0.2,
+  "boltz_tau": 0.2,
+  "lam_cfm": 1.4,
+  "lam_velocity": 0.9,
+  "lam_loc": 3.0,
+  "lam_cons": 0.85
+ }
+}

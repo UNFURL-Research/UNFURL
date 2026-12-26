@@ -1,0 +1,41 @@
+{
+ "scenes_285": {
+  "steps": [
+   7000,
+   5000,
+   5000
+  ],
+  "steps_kept": [
+   5500,
+   5000,
+   4000
+  ],
+  "seeds": [
+   20261126,
+   20261127,
+   20261128
+  ]
+ },
+ "scenes_396": {
+  "steps": 5500,
+  "steps_kept": [
+   5500,
+   5500,
+   5500
+  ],
+  "seeds": [
+   20261126,
+   20261127,
+   20261128
+  ]
+ },
+ "shared": {
+  "start": "random",
+  "batch": 64,
+  "learning_rate": 0.00056,
+  "weight_decay": 0.04,
+  "averaging_factor": 0.995,
+  "flow_steps_train": 2,
+  "subset_seed": 20261126
+ }
+}
